@@ -15,7 +15,7 @@ export default function HomePage() {
           description="Professional tire services, friendly people, and dependable service to keep you moving."
           stats={[
             {
-              value: "~30m",
+              value: "~2000",
               label: "Avg Turnaround"
             },
             {
